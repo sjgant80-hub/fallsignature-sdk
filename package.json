@@ -1,0 +1,48 @@
+{
+  "name": "@ai-native-solutions/fallsignature-sdk",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Sovereign SDK for FallSignature - private content signing - Ed25519 keypair, sign/verify text or file bytes, quine-mode self-referencing stamps, IndexedDB persist, AES-GCM passphrase export.",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": { "types": "./src/index.d.ts", "import": "./src/index.js" },
+    "./keypair": "./src/keypair.js",
+    "./sign": "./src/sign.js",
+    "./verify": "./src/verify.js",
+    "./quine": "./src/quine.js",
+    "./util": "./src/util.js"
+  },
+  "files": ["src/", "docs/", "examples/", "README.md", "LICENSE"],
+  "scripts": {
+    "example": "node examples/quick-start.mjs"
+  },
+  "keywords": [
+    "fallsignature",
+    "ed25519",
+    "web-crypto",
+    "signing",
+    "sovereign",
+    "estate",
+    "ai-native-solutions",
+    "indexeddb",
+    "quine",
+    "private"
+  ],
+  "author": "AI-Native Solutions",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/fallsignature-sdk.git"
+  },
+  "homepage": "https://sjgant80-hub.github.io/fallsignature-sdk/",
+  "bugs": {
+    "url": "https://github.com/sjgant80-hub/fallsignature-sdk/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
